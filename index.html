@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión Inteligente de Residuos Sólidos - Talara</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Reveal.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            
+            <!-- DIAPOSITIVA 1: Portada -->
+            <section id="slide-1" class="slide-cover" data-background-image="assets/images/cover.png" data-background-size="cover" data-background-position="center">
+                <div class="cover-overlay"></div>
+                <div class="slide-container">
+                    <div class="cover-header">
+                        <span class="institution-tag font-mono">IESTP "LUCIANO CASTILLO COLONNA"</span>
+                        <span class="program-tag">Desarrollo de Sistemas de Información</span>
+                    </div>
+                    
+                    <div class="cover-content">
+                        <div class="project-badge font-mono">PERFIL DE PROYECTO SIMPLICADO</div>
+                        <h1 class="main-title" id="title-anim">Sistema Integral de Reporte y Gestión Inteligente de Residuos Sólidos</h1>
+                        <p class="subtitle" id="subtitle-anim">Provincia de Talara, Piura | Oportunidades de Negocio — Ciclo V</p>
+                    </div>
+                    
+                    <div class="cover-footer">
+                        <div class="team-group">
+                            <p class="footer-label font-mono">EQUIPO FORMULADOR</p>
+                            <ul class="team-list">
+                                <li class="team-member">Yerik Joshua Martínez Guerrero</li>
+                                <li class="team-member">Eduardo Antonio Álvarez Álvarez</li>
+                                <li class="team-member">Jesua Ramírez Chira</li>
+                                <li class="team-member">Santiago Núñez Ramírez</li>
+                            </ul>
+                        </div>
+                        <div class="docent-group text-right">
+                            <p class="footer-label font-mono">DOCENTE</p>
+                            <p class="docent-name">Jorge Urbina Sanjinez</p>
+                            <p class="project-year font-mono">Talara, 2026</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DIAPOSITIVA 2: Contexto del Problema -->
+            <section id="slide-2" class="slide-context" data-background-image="assets/images/problem.png" data-background-size="cover">
+                <div class="context-overlay"></div>
+                <div class="slide-container">
+                    <div class="slide-header">
+                        <span class="slide-num font-mono">01</span>
+                        <h2 class="slide-title text-white">Contexto del Problema</h2>
+                    </div>
+                    
+                    <div class="context-body">
+                        <div class="context-info-box">
+                            <span class="section-tag font-mono text-emerald">LA REALIDAD DE TALARA</span>
+                            <h3>Crisis silenciosa en la costa norte</h3>
+                            <p>Talara, conocida por su riqueza petrolera e industrial, enfrenta una crisis progresiva en el manejo de residuos sólidos. El crecimiento urbano acelerado y las rutas de recolección estáticas han dejado obsoleto el sistema municipal tradicional, creando riesgos sanitarios y ambientales severos.</p>
+                        </div>
+                        
+                        <div class="hotspots-container">
+                            <!-- Hotspot 1: Quebrada Acholado -->
+                            <div class="hotspot animate-pulse-light" id="hotspot-acholado" style="top: 35%; left: 45%;">
+                                <div class="hotspot-pulse"></div>
+                                <div class="hotspot-tooltip">
+                                    <h4>Quebrada Acholado</h4>
+                                    <p>Zona crítica de vertimiento ilegal de basura y desmonte que amenaza directamente el ecosistema local.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Hotspot 2: Puntos Críticos -->
+                            <div class="hotspot animate-pulse-light" id="hotspot-points" style="top: 60%; left: 75%;">
+                                <div class="hotspot-pulse"></div>
+                                <div class="hotspot-tooltip">
+                                    <h4>Botaderos Clandestinos</h4>
+                                    <p>Más de 40 focos infecciosos identificados por la OEFA en las periferias de la ciudad.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DIAPOSITIVA 3: Diagnóstico -->
+            <section id="slide-3" class="slide-diagnosis">
+                <div class="slide-container">
+                    <div class="slide-header">
+                        <span class="slide-num font-mono">02</span>
+                        <h2 class="slide-title">Diagnóstico del Problema</h2>
+                    </div>
+                    
+                    <div class="grid-columns-2 mt-4">
+                        <div class="diagnosis-text">
+                            <span class="section-tag font-mono text-blue">DATOS Y ANÁLISIS DE LA OEFA</span>
+                            <h3 class="text-display">La ineficiencia del modelo tradicional analógico</h3>
+                            <p class="lead-text">El diagnóstico revela que el modelo tradicional de recolección, basado en rutas estáticas y supervisión manual, no responde a la demanda. La falta de canales de comunicación directa retrasa la acción municipal y fomenta la proliferación de basureros informales.</p>
+                            
+                            <div class="mini-stats-grid">
+                                <div class="mini-stat-card">
+                                    <h4 class="font-mono text-emerald">SIGERSOL</h4>
+                                    <p>Sistema oficial del MINAM reporta alertas constantes en la provincia de Talara.</p>
+                                </div>
+                                <div class="mini-stat-card">
+                                    <h4 class="font-mono text-blue">OEFA</h4>
+                                    <p>Fiscalización ambiental exige modernizar las estrategias de control y reporte.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="diagnosis-visual flex-center">
+                            <div class="chart-wrapper">
+                                <h4 class="chart-title font-mono text-center">Generación vs Capacidad de Recolección (2024)</h4>
+                                <canvas id="chart-diagnosis" style="max-height: 250px;"></canvas>
+                                <div class="chart-overlay-stat">
+                                    <span class="stat-number font-mono text-blue" id="diag-stat-percent">82%</span>
+                                    <span class="stat-desc">Eficiencia operativa</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DIAPOSITIVA 4: Evidencias -->
+            <section id="slide-4" class="slide-evidence">
+                <div class="slide-container">
+                    <div class="slide-header">
+                        <span class="slide-num font-mono">03</span>
+                        <h2 class="slide-title">Evidencias del Problema</h2>
+                    </div>
+                    
+                    <p class="section-desc">Principales indicadores recolectados desde fuentes oficiales de fiscalización ambiental.</p>
+                    
+                    <div class="cards-grid mt-4">
+                        <!-- Tarjeta 1: Volumen de Residuos -->
+                        <div class="evidence-card" id="card-ev-1">
+                            <div class="card-icon"><i class="fa-solid fa-dumpster text-blue"></i></div>
+                            <span class="card-tag font-mono">GENERACIÓN</span>
+                            <h3 class="card-number font-mono text-blue"><span class="counter" data-target="22000">0</span> t</h3>
+                            <p class="card-title">Residuos Sólidos en 2024</p>
+                            <p class="card-body">Aproximadamente 22,000 toneladas anuales recolectadas, excediendo la logística municipal actual.</p>
+                            <span class="card-source font-mono">Fuente: Municipalidad de Talara</span>
+                        </div>
+
+                        <!-- Tarjeta 2: Botaderos Clandestinos -->
+                        <div class="evidence-card" id="card-ev-2">
+                            <div class="card-icon"><i class="fa-solid fa-triangle-exclamation text-emerald"></i></div>
+                            <span class="card-tag font-mono">PUNTOS CRÍTICOS</span>
+                            <h3 class="card-number font-mono text-emerald"><span class="counter" data-target="40">0</span></h3>
+                            <p class="card-title">Botaderos Erradicados</p>
+                            <p class="card-body">Focos de basura eliminados por Gestión Ambiental, pero con una altísima tasa de reincidencia.</p>
+                            <span class="card-source font-mono">Fuente: MINAM / SIGERSOL</span>
+                        </div>
+
+                        <!-- Tarjeta 3: Ecosistema Local -->
+                        <div class="evidence-card" id="card-ev-3">
+                            <div class="card-icon"><i class="fa-solid fa-biohazard text-red"></i></div>
+                            <span class="card-tag font-mono">ECOSISTEMA</span>
+                            <h3 class="card-number font-mono text-red">Crítico</h3>
+                            <p class="card-title">Quebrada Acholado</p>
+                            <p class="card-body">Zona de alta vulnerabilidad ambiental debido al vertimiento ilegal constante de desmonte y basura.</p>
+                            <span class="card-source font-mono">Fuente: Reporte de OEFA</span>
+                        </div>
+
+                        <!-- Tarjeta 4: Participación Ciudadana -->
+                        <div class="evidence-card" id="card-ev-4">
+                            <div class="card-icon"><i class="fa-solid fa-mobile-screen-button text-blue"></i></div>
+                            <span class="card-tag font-mono">PARTICIPACIÓN</span>
+                            <h3 class="card-number font-mono text-blue">Nula</h3>
+                            <p class="card-title">Canal Digital Oficial</p>
+                            <p class="card-body">Ausencia absoluta de plataformas municipales para el reporte en tiempo real de infracciones.</p>
+                            <span class="card-source font-mono">Fuente: Subgerencia de TI</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DIAPOSITIVA 5: Objetivos -->
+            <section id="slide-5" class="slide-objectives">
+                <div class="slide-container">
+                    <div class="slide-header">
+                        <span class="slide-num font-mono">04</span>
+                        <h2 class="slide-title">Objetivos del Proyecto</h2>
+                    </div>
+                    
+                    <div class="grid-columns-timeline mt-4">
+                        <div class="objective-general-box">
+                            <span class="section-tag font-mono text-emerald">PROPÓSITO CENTRAL</span>
+                            <h3>Objetivo General</h3>
+                            <p class="general-text">Diseñar e implementar una plataforma tecnológica integral que permita el reporte ciudadano georreferenciado, el monitoreo analítico y la gestión eficiente de los residuos sólidos urbanos en la Provincia de Talara, con el fin de reducir los puntos críticos de contaminación y optimizar la capacidad de respuesta de la administración municipal.</p>
+                        </div>
+                        
+                        <div class="timeline-container">
+                            <div class="timeline-line"></div>
+                            
+                            <div class="timeline-item" data-index="1">
+                                <div class="timeline-icon"><i class="fa-solid fa-mobile text-emerald"></i></div>
+                                <div class="timeline-content">
+                                    <h4 class="font-mono">1. Aplicación Móvil Ciudadana</h4>
+                                    <p>Desarrollar una app intuitiva que permita reportar acumulaciones de basura con foto y geolocalización GPS en tiempo real.</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item" data-index="2">
+                                <div class="timeline-icon"><i class="fa-solid fa-chart-line text-blue"></i></div>
+                                <div class="timeline-content">
+                                    <h4 class="font-mono">2. Panel de Control Web (Dashboard)</h4>
+                                    <p>Implementar un sistema de control para la Subgerencia de Gestión Ambiental, optimizando la asignación de recursos.</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item" data-index="3">
+                                <div class="timeline-icon"><i class="fa-solid fa-clock-rotate-left text-blue"></i></div>
+                                <div class="timeline-content">
+                                    <h4 class="font-mono">3. Reducción de Tiempos</h4>
+                                    <p>Digitalizar el flujo operativo para acelerar la respuesta ante alertas ciudadanas mediante indicadores clave (KPIs).</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item" data-index="4">
+                                <div class="timeline-icon"><i class="fa-solid fa-hands-holding-child text-emerald"></i></div>
+                                <div class="timeline-content">
+                                    <h4 class="font-mono">4. Educación y Corresponsabilidad</h4>
+                                    <p>Integrar un sistema de notificaciones sobre horarios de recolección y buenas prácticas de reciclaje.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DIAPOSITIVA 6: Beneficiarios -->
+            <section id="slide-6" class="slide-beneficiaries">
+                <div class="slide-container">
+                    <div class="slide-header">
+                        <span class="slide-num font-mono">05</span>
+                        <h2 class="slide-title">Población Beneficiaria</h2>
+                    </div>
+                    
+                    <p class="section-desc text-center">Identificación de los actores que se benefician directa e indirectamente.</p>
+                    
+                    <div class="beneficiaries-diagram mt-4">
+                        <svg class="svg-connections" id="svg-beneficiaries" viewBox="0 0 1000 400">
+                            <!-- Conexiones dibujadas con GSAP -->
+                            <path class="connection-line" id="path-to-direct" d="M500 200 C300 200, 300 100, 150 100" />
+                            <path class="connection-line" id="path-to-direct-op" d="M500 200 C300 200, 300 300, 150 300" />
+                            <path class="connection-line" id="path-to-indirect-tour" d="M500 200 C700 200, 700 100, 850 100" />
+                            <path class="connection-line" id="path-to-indirect-eco" d="M500 200 C700 200, 700 300, 850 300" />
+                        </svg>
+                        
+                        <!-- Nodo Central -->
+                        <div class="node-central" id="node-ben-center">
+                            <div class="node-content">
+                                <i class="fa-solid fa-users-gear text-white"></i>
+                                <span class="font-mono">TALARA</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Beneficiarios Directos (Izquierda) -->
+                        <div class="beneficiary-node direct" id="node-ben-direct-1" style="top: 25%; left: 15%;">
+                            <div class="node-icon"><i class="fa-solid fa-house-chimney text-emerald"></i></div>
+                            <div class="node-text text-left">
+                                <span class="label font-mono text-emerald">DIRECTO</span>
+                                <h4>~100,000 Ciudadanos</h4>
+                                <p>Población urbana que experimentará calles más limpias y un entorno salubre.</p>
+                            </div>
+                        </div>
+
+                        <div class="beneficiary-node direct" id="node-ben-direct-2" style="top: 75%; left: 15%;">
+                            <div class="node-icon"><i class="fa-solid fa-truck-pickup text-emerald"></i></div>
+                            <div class="node-text text-left">
+                                <span class="label font-mono text-emerald">DIRECTO</span>
+                                <h4>Personal Municipal</h4>
+                                <p>Choferes y supervisores con rutas óptimas e información en tiempo real.</p>
+                            </div>
+                        </div>
+
+                        <!-- Beneficiarios Indirectos (Derecha) -->
+                        <div class="beneficiary-node indirect" id="node-ben-indirect-1" style="top: 25%; left: 85%;">
+                            <div class="node-icon"><i class="fa-solid fa-umbrella-beach text-blue"></i></div>
+                            <div class="node-text text-right">
+                                <span class="label font-mono text-blue">INDIRECTO</span>
+                                <h4>Comercio y Turismo</h4>
+                                <p>Hoteles y negocios locales beneficiados por una mejor imagen urbana.</p>
+                            </div>
+                        </div>
+
+                        <div class="beneficiary-node indirect" id="node-ben-indirect-2" style="top: 75%; left: 85%;">
+                            <div class="node-icon"><i class="fa-solid fa-leaf text-blue"></i></div>
+                            <div class="node-text text-right">
+                                <span class="label font-mono text-blue">INDIRECTO</span>
+                                <h4>Ecosistema y Salud</h4>
+                                <p>Reducción de lixiviados en suelos y menor incidencia de enfermedades.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DIAPOSITIVA 7: Alternativas de Solución -->
+            <section id="slide-7" class="slide-alternatives">
+                <div class="slide-container">
+                    <div class="slide-header">
+                        <span class="slide-num font-mono">06</span>
+                        <h2 class="slide-title">Alternativas de Solución</h2>
+                    </div>
+                    
+                    <div class="grid-columns-2 mt-4">
+                        <!-- Alternativa 1: Tradicional -->
+                        <div class="alternative-card" id="alt-card-1">
+                            <div class="alt-header">
+                                <span class="alt-label font-mono text-slate">ALTERNATIVAS RECHAZADAS</span>
+                                <h3>1. Fortalecimiento Tradicional</h3>
+                            </div>
+                            <ul class="alt-list">
+                                <li><i class="fa-solid fa-circle-xmark text-red"></i> Aumento de flota sin optimización (rutas ciegas)</li>
+                                <li><i class="fa-solid fa-circle-xmark text-red"></i> Mayor gasto continuo en combustible y mantenimiento</li>
+                                <li><i class="fa-solid fa-circle-xmark text-red"></i> Cero participación ciudadana activa</li>
+                                <li><i class="fa-solid fa-circle-xmark text-red"></i> Monitoreo analógico e ineficiente</li>
+                            </ul>
+                            <div class="alt-metrics">
+                                <div class="metric font-mono">Costo: <span>MUY ALTO</span></div>
+                                <div class="metric font-mono">Impacto: <span>BAJO</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Alternativa 2: Propuesta Tecnológica -->
+                        <div class="alternative-card selected" id="alt-card-2">
+                            <div class="selection-badge font-mono">PROPUESTA SELECCIONADA</div>
+                            
+                            <div class="alt-header">
+                                <span class="alt-label font-mono text-emerald">ALTERNATIVAS SELECCIONADAS</span>
+                                <h3>2. Ecosistema de Reporte Inteligente</h3>
+                            </div>
+                            <ul class="alt-list">
+                                <li><i class="fa-solid fa-circle-check text-emerald"></i> App Móvil Ciudadana + Panel de Control Web</li>
+                                <li><i class="fa-solid fa-circle-check text-emerald"></i> Georreferenciación y mapas térmicos de demanda</li>
+                                <li><i class="fa-solid fa-circle-check text-emerald"></i> Optimización algorítmica de rutas de recolección</li>
+                                <li><i class="fa-solid fa-circle-check text-emerald"></i> Escalabilidad digital en la nube con bajo costo operativo</li>
+                            </ul>
+                            <div class="alt-metrics">
+                                <div class="metric font-mono">Costo: <span class="text-emerald">MEDIO</span></div>
+                                <div class="metric font-mono">Impacto: <span class="text-emerald">ALTO</span></div>
+                            </div>
+                            
+                            <!-- Check animado SVG -->
+                            <div class="success-checkmark-wrapper">
+                                <svg class="checkmark-svg" viewBox="0 0 52 52">
+                                    <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+                                    <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DIAPOSITIVA 8: Funcionamiento del Sistema (Slide de Firma) -->
+            <section id="slide-8" class="slide-flow">
+                <div class="slide-container">
+                    <div class="slide-header">
+                        <span class="slide-num font-mono">07</span>
+                        <h2 class="slide-title">Funcionamiento del Sistema</h2>
+                    </div>
+                    
+                    <p class="section-desc">Ciclo interactivo de reporte ciudadano y gestión inteligente de limpieza.</p>
+                    
+                    <div class="flow-diagram-container">
+                        <svg class="svg-flow-lines" id="svg-flow-connections" viewBox="0 0 1100 150">
+                            <!-- Flechas que se dibujan secuencialmente -->
+                            <path class="flow-line" id="flow-line-1" d="M120 75 L180 75" />
+                            <path class="flow-line" id="flow-line-2" d="M300 75 L360 75" />
+                            <path class="flow-line" id="flow-line-3" d="M480 75 L540 75" />
+                            <path class="flow-line" id="flow-line-4" d="M660 75 L720 75" />
+                            <path class="flow-line" id="flow-line-5" d="M840 75 L900 75" />
+                        </svg>
+                        
+                        <div class="flow-nodes-wrapper">
+                            <!-- Paso 1: Ciudadano -->
+                            <div class="flow-node" id="node-flow-1">
+                                <div class="node-icon-circle bg-blue"><i class="fa-solid fa-user text-white"></i></div>
+                                <h4>Ciudadano</h4>
+                                <span class="step-num font-mono">01</span>
+                            </div>
+
+                            <!-- Paso 2: Captura Foto -->
+                            <div class="flow-node" id="node-flow-2">
+                                <div class="node-icon-circle bg-emerald"><i class="fa-solid fa-camera text-white"></i></div>
+                                <h4>Captura Foto</h4>
+                                <span class="step-num font-mono">02</span>
+                            </div>
+
+                            <!-- Paso 3: Aplicación -->
+                            <div class="flow-node" id="node-flow-3">
+                                <div class="node-icon-circle bg-blue"><i class="fa-solid fa-mobile-screen text-white"></i></div>
+                                <h4>Aplicación</h4>
+                                <span class="step-num font-mono">03</span>
+                            </div>
+
+                            <!-- Paso 4: Servidor -->
+                            <div class="flow-node" id="node-flow-4">
+                                <div class="node-icon-circle bg-emerald"><i class="fa-solid fa-server text-white"></i></div>
+                                <h4>Servidor Cloud</h4>
+                                <span class="step-num font-mono">04</span>
+                            </div>
+
+                            <!-- Paso 5: Municipalidad -->
+                            <div class="flow-node" id="node-flow-5">
+                                <div class="node-icon-circle bg-blue"><i class="fa-solid fa-landmark text-white"></i></div>
+                                <h4>Municipalidad</h4>
+                                <span class="step-num font-mono">05</span>
+                            </div>
+
+                            <!-- Paso 6: Personal y Éxito -->
+                            <div class="flow-node" id="node-flow-6">
+                                <div class="node-icon-circle bg-emerald" id="success-node-trigger">
+                                    <i class="fa-solid fa-circle-check text-white"></i>
+                                </div>
+                                <h4>¡Resuelto!</h4>
+                                <span class="step-num font-mono">06</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Animación de Éxito de Cierre -->
+                    <div class="success-screen-overlay" id="success-screen">
+                        <div class="success-card">
+                            <div class="success-animation-container">
+                                <!-- Animado vía GSAP / CSS -->
+                                <div class="big-check-circle">
+                                    <i class="fa-solid fa-check text-white"></i>
+                                </div>
+                            </div>
+                            <h3>Incidencia Resuelta con Éxito</h3>
+                            <p>El personal operativo limpió la zona crítica e informó al sistema en un tiempo récord de respuesta.</p>
+                            <button class="btn-restart-flow font-mono" id="btn-restart-flow"><i class="fa-solid fa-rotate-right"></i> REPETIR FLUJO</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DIAPOSITIVA 9: Presupuesto -->
+            <section id="slide-9" class="slide-budget">
+                <div class="slide-container">
+                    <div class="slide-header">
+                        <span class="slide-num font-mono">08</span>
+                        <h2 class="slide-title">Presupuesto del Proyecto</h2>
+                    </div>
+                    
+                    <div class="grid-columns-budget mt-4">
+                        <div class="budget-chart-container">
+                            <canvas id="chart-budget"></canvas>
+                        </div>
+                        
+                        <div class="budget-details">
+                            <span class="section-tag font-mono text-emerald">PRESUPUESTO DESGLOSADO</span>
+                            <h3>Costo Total Estimado</h3>
+                            <h2 class="total-cost text-blue font-mono">S/ 62,700.00</h2>
+                            <p class="budget-notes">Presupuesto para el primer año de operaciones (en Soles).</p>
+                            
+                            <div class="budget-legend">
+                                <div class="legend-item"><span class="color-box bg-blue"></span> Recursos Humanos (S/ 35,000)</div>
+                                <div class="legend-item"><span class="color-box bg-emerald"></span> Equipamiento (S/ 6,500)</div>
+                                <div class="legend-item"><span class="color-box bg-green"></span> Contingencias 10% (S/ 5,700)</div>
+                                <div class="legend-item"><span class="color-box bg-sky"></span> Difusión (S/ 5,000)</div>
+                                <div class="legend-item"><span class="color-box bg-cyan"></span> Infraestructura (S/ 4,800)</div>
+                                <div class="legend-item"><span class="color-box bg-teal"></span> Software (S/ 3,500)</div>
+                                <div class="legend-item"><span class="color-box bg-slate"></span> Capacitación (S/ 2,200)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DIAPOSITIVA 10: Cronograma -->
+            <section id="slide-10" class="slide-gantt">
+                <div class="slide-container">
+                    <div class="slide-header">
+                        <span class="slide-num font-mono">09</span>
+                        <h2 class="slide-title">Cronograma de Ejecución</h2>
+                    </div>
+                    
+                    <p class="section-desc">Cronograma de 16 semanas con metodología ágil y entregas progresivas.</p>
+                    
+                    <div class="gantt-chart mt-4">
+                        <div class="gantt-timeline-headers font-mono">
+                            <div class="gantt-header-empty">Fase / Actividad</div>
+                            <div class="gantt-month-col">Mes 1</div>
+                            <div class="gantt-month-col">Mes 2</div>
+                            <div class="gantt-month-col">Mes 3</div>
+                            <div class="gantt-month-col">Mes 4</div>
+                        </div>
+                        
+                        <div class="gantt-body">
+                            <!-- Fase 1 -->
+                            <div class="gantt-row" id="gantt-row-1">
+                                <div class="gantt-task-name">1. Levantamiento de requerimientos</div>
+                                <div class="gantt-bar-container">
+                                    <div class="gantt-bar bg-blue" style="margin-left: 0%; width: 12.5%;" data-duration="S1 - S2"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Fase 2 -->
+                            <div class="gantt-row" id="gantt-row-2">
+                                <div class="gantt-task-name">2. Diseño de arquitectura y UX/UI</div>
+                                <div class="gantt-bar-container">
+                                    <div class="gantt-bar bg-emerald" style="margin-left: 12.5%; width: 12.5%;" data-duration="S3 - S4"></div>
+                                </div>
+                            </div>
+
+                            <!-- Fase 3 -->
+                            <div class="gantt-row" id="gantt-row-3">
+                                <div class="gantt-task-name">3. Desarrollo Backend y Base de Datos</div>
+                                <div class="gantt-bar-container">
+                                    <div class="gantt-bar bg-blue" style="margin-left: 25%; width: 25%;" data-duration="S5 - S8"></div>
+                                </div>
+                            </div>
+
+                            <!-- Fase 4 -->
+                            <div class="gantt-row" id="gantt-row-4">
+                                <div class="gantt-task-name">4. Desarrollo de App Móvil y Web</div>
+                                <div class="gantt-bar-container">
+                                    <div class="gantt-bar bg-emerald" style="margin-left: 31.25%; width: 37.5%;" data-duration="S6 - S11"></div>
+                                </div>
+                            </div>
+
+                            <!-- Fase 5 -->
+                            <div class="gantt-row" id="gantt-row-5">
+                                <div class="gantt-task-name">5. Pruebas de Calidad (QA) e Integración</div>
+                                <div class="gantt-bar-container">
+                                    <div class="gantt-bar bg-blue" style="margin-left: 62.5%; width: 18.75%;" data-duration="S11 - S13"></div>
+                                </div>
+                            </div>
+
+                            <!-- Fase 6 -->
+                            <div class="gantt-row" id="gantt-row-6">
+                                <div class="gantt-task-name">6. Despliegue en la nube y config.</div>
+                                <div class="gantt-bar-container">
+                                    <div class="gantt-bar bg-emerald" style="margin-left: 75%; width: 6.25%;" data-duration="S13"></div>
+                                </div>
+                            </div>
+
+                            <!-- Fase 7 -->
+                            <div class="gantt-row" id="gantt-row-7">
+                                <div class="gantt-task-name">7. Capacitación al personal municipal</div>
+                                <div class="gantt-bar-container">
+                                    <div class="gantt-bar bg-blue" style="margin-left: 81.25%; width: 12.5%;" data-duration="S14 - S15"></div>
+                                </div>
+                            </div>
+
+                            <!-- Fase 8 -->
+                            <div class="gantt-row" id="gantt-row-8">
+                                <div class="gantt-task-name">8. Lanzamiento oficial y difusión</div>
+                                <div class="gantt-bar-container">
+                                    <div class="gantt-bar bg-emerald" style="margin-left: 93.75%; width: 6.25%;" data-duration="S16"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DIAPOSITIVA 11: Beneficios -->
+            <section id="slide-11" class="slide-benefits">
+                <div class="slide-container">
+                    <div class="slide-header">
+                        <span class="slide-num font-mono">10</span>
+                        <h2 class="slide-title">Beneficios Esperados</h2>
+                    </div>
+                    
+                    <p class="section-desc">Clasificación de los beneficios por dimensión de impacto.</p>
+                    
+                    <div class="benefits-grid mt-4">
+                        <!-- Bloque 1: Ambiental -->
+                        <div class="benefit-block" id="benefit-block-1">
+                            <div class="block-icon bg-emerald-light"><i class="fa-solid fa-tree text-emerald"></i></div>
+                            <h3>Ambientales</h3>
+                            <p>Disminución drástica de la contaminación de suelos y del aire causada por la quema de basura. Protección de ecosistemas vulnerables como la quebrada Acholado al evitarse vertimientos clandestinos.</p>
+                        </div>
+                        
+                        <!-- Bloque 2: Social -->
+                        <div class="benefit-block" id="benefit-block-2">
+                            <div class="block-icon bg-blue-light"><i class="fa-solid fa-people-group text-blue"></i></div>
+                            <h3>Sociales</h3>
+                            <p>Mejora significativa en la calidad de vida y salud pública de los talareños. Fomento de un sentido de comunidad y empoderamiento ciudadano a través de la fiscalización activa.</p>
+                        </div>
+
+                        <!-- Bloque 3: Tecnológico -->
+                        <div class="benefit-block" id="benefit-block-3">
+                            <div class="block-icon bg-slate-light"><i class="fa-solid fa-laptop-code text-slate"></i></div>
+                            <h3>Tecnológicos</h3>
+                            <p>Cierre de la brecha digital en la gestión pública local. Dotación de infraestructura de software moderno y bases de datos históricas que servirán para futuras integraciones de Smart City.</p>
+                        </div>
+
+                        <!-- Bloque 4: Institucional -->
+                        <div class="benefit-block" id="benefit-block-4">
+                            <div class="block-icon bg-green-light"><i class="fa-solid fa-building-columns text-green"></i></div>
+                            <h3>Institucionales</h3>
+                            <p>Mejora en la imagen corporativa de la Municipalidad Provincial de Talara, proyectando transparencia, innovación y eficiencia administrativa ante los ojos del ciudadano. Ahorro de combustible y mayor vida útil de camiones.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DIAPOSITIVA 12: Conclusiones y Cierre -->
+            <section id="slide-12" class="slide-conclusions" data-background-image="assets/images/sunset.png" data-background-size="cover">
+                <div class="conclusions-overlay"></div>
+                <div class="slide-container">
+                    <div class="slide-header">
+                        <span class="slide-num font-mono">11</span>
+                        <h2 class="slide-title text-white">Conclusiones del Proyecto</h2>
+                    </div>
+                    
+                    <div class="conclusions-body mt-4">
+                        <div class="conclusions-list-wrapper">
+                            <div class="conclusion-item" id="conclusion-item-1">
+                                <div class="conclusion-number font-mono">01</div>
+                                <p>La deficiente gestión de residuos sólidos en Talara no obecece únicamente a la falta de vehículos, sino a la carencia de un **sistema de información moderno** que articule las necesidades ciudadanas con la respuesta municipal.</p>
+                            </div>
+                            
+                            <div class="conclusion-item" id="conclusion-item-2">
+                                <div class="conclusion-number font-mono">02</div>
+                                <p>La implementación del **"Sistema Integral de Reporte y Gestión Inteligente"** representa la solución más viable, escalable y económica para abordar la limpieza pública, superando al modelo tradicional.</p>
+                            </div>
+
+                            <div class="conclusion-item" id="conclusion-item-3">
+                                <div class="conclusion-number font-mono">03</div>
+                                <p>El empoderamiento ciudadano a través de herramientas tecnológicas es un factor determinante para el **éxito de las políticas públicas ambientales**, convirtiendo al residente en un agente activo.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pantalla de Gracias final -->
+                    <div class="thanks-wrapper" id="thanks-screen">
+                        <h1 class="thanks-title">¡Gracias por su atención!</h1>
+                        <p class="thanks-subtitle">"Por un Talara limpio, inteligente y sostenible"</p>
+                        <div class="thanks-footer font-mono">
+                            <span>Yerik Joshua M. G.</span> • 
+                            <span>Eduardo Antonio Á. Á.</span> • 
+                            <span>Jesua Ramírez C.</span> • 
+                            <span>Santiago Núñez R.</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- JS Libraries via CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script src="js/app.js"></script>
+    <script src="js/charts.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/presentation.js"></script>
+</body>
+</html>

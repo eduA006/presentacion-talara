@@ -1,0 +1,207 @@
+/* ==========================================================================
+   DISEÑO RESPONSIVO Y SOPORTE MULTI-RESOLUCIÓN
+   Adaptación de layouts para 4K, 1080p, 1366x768 y Tablets
+   ========================================================================== */
+
+/* Ajustes Generales para pantallas medianas (1366x768) */
+@media screen and (max-height: 780px) {
+    .slide-container {
+        padding: 1.5rem 2.5rem;
+    }
+    
+    .slide-header {
+        margin-bottom: 1rem;
+        padding-bottom: 0.5rem;
+    }
+    
+    .slide-title {
+        font-size: 1.8rem !important;
+    }
+    
+    .section-desc {
+        font-size: 0.95rem;
+        margin-bottom: 1rem;
+    }
+    
+    /* Ajustes en grids */
+    .cards-grid {
+        gap: 1rem;
+        margin-top: 1rem !important;
+    }
+    
+    .evidence-card {
+        padding: 1.25rem 1rem;
+    }
+    
+    .card-number {
+        font-size: 1.8rem !important;
+    }
+    
+    .card-body {
+        margin-bottom: 0.75rem;
+    }
+    
+    /* Ajustes en timeline */
+    .timeline-item {
+        margin-bottom: 0.75rem;
+    }
+    
+    .timeline-content {
+        padding: 0.75rem 1rem;
+    }
+    
+    /* Ajustes en flujo */
+    .flow-diagram-container {
+        height: 200px;
+        margin-top: 1.5rem;
+    }
+    
+    .flow-node {
+        width: 90px;
+    }
+    
+    .node-icon-circle {
+        width: 52px;
+        height: 52px;
+        font-size: 1.2rem;
+    }
+    
+    /* Ajustes en Gantt */
+    .gantt-row {
+        padding: 0.5rem 0;
+    }
+    
+    .gantt-task-name {
+        font-size: 0.75rem;
+    }
+}
+
+/* Ajustes para Tablets e Interfaces de baja anchura (<= 1024px) */
+@media screen and (max-width: 1024px) {
+    .grid-columns-2, .grid-columns-timeline, .grid-columns-budget {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .diagnosis-visual, .budget-chart-container {
+        display: flex;
+        justify-content: center;
+        max-height: 220px;
+    }
+    
+    /* Reducir tarjetas en evidencias */
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Ocultar líneas de conexión de beneficiarios en pantallas pequeñas para evitar solapamiento */
+    .svg-connections, .svg-flow-lines {
+        display: none;
+    }
+    
+    .beneficiaries-diagram {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        height: auto;
+    }
+    
+    .node-central {
+        display: none; /* Ocultar nodo central en móviles/tablets */
+    }
+    
+    .beneficiary-node {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        transform: none !important;
+        width: 100% !important;
+        margin-bottom: 0.5rem;
+        text-align: left;
+    }
+    
+    .beneficiary-node .node-text {
+        text-align: left !important;
+    }
+    
+    /* Flujo en vertical para tablets */
+    .flow-nodes-wrapper {
+        position: relative;
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 0;
+        height: auto;
+    }
+    
+    .flow-node {
+        width: 100%;
+        flex-direction: row;
+        gap: 1.5rem;
+        opacity: 0.5;
+        text-align: left;
+    }
+    
+    .flow-node .step-num {
+        position: relative;
+        top: auto;
+        right: auto;
+    }
+    
+    /* Gantt en pantallas pequeñas */
+    .gantt-timeline-headers {
+        grid-template-columns: 200px repeat(4, 1fr);
+    }
+    
+    .gantt-row {
+        grid-template-columns: 200px 1fr;
+    }
+}
+
+/* Pantallas Ultra Anchas y 4K (>= 2560px) */
+@media screen and (min-width: 2000px) {
+    .slide-container {
+        max-width: 1800px;
+        margin: 0 auto;
+        padding: 6rem;
+    }
+    
+    .slide-title {
+        font-size: 3.5rem !important;
+    }
+    
+    .section-desc {
+        font-size: 1.6rem;
+    }
+    
+    .evidence-card {
+        padding: 3rem 2.5rem;
+    }
+    
+    .card-number {
+        font-size: 3.5rem !important;
+    }
+    
+    .card-title {
+        font-size: 1.4rem;
+    }
+    
+    .card-body {
+        font-size: 1.15rem;
+    }
+    
+    .timeline-content h4 {
+        font-size: 1.4rem;
+    }
+    
+    .timeline-content p {
+        font-size: 1.15rem;
+    }
+    
+    .beneficiary-node h4 {
+        font-size: 1.4rem;
+    }
+    
+    .beneficiary-node p {
+        font-size: 1.1rem;
+    }
+}
