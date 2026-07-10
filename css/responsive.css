@@ -1,86 +1,120 @@
 /* ==========================================================================
    DISEÑO RESPONSIVO Y SOPORTE MULTI-RESOLUCIÓN
-   Adaptación de layouts para 4K, 1080p, 1366x768 y Tablets
+   Adaptación de layouts para 4K, 1080p, 1366x768, Tablets y Móviles
    ========================================================================== */
 
-/* Ajustes Generales para pantallas medianas (1366x768) */
+/* ==========================================================================
+   1. Pantallas Medianas / Laptops (1366x768 o menor altura)
+   ========================================================================== */
 @media screen and (max-height: 780px) {
     .slide-container {
-        padding: 1.5rem 2.5rem;
+        padding: 1.5rem 2rem;
     }
     
     .slide-header {
-        margin-bottom: 1rem;
-        padding-bottom: 0.5rem;
+        margin-bottom: 0.75rem;
+        padding-bottom: 0.25rem;
     }
     
     .slide-title {
-        font-size: 1.8rem !important;
+        font-size: 1.6rem !important;
     }
     
     .section-desc {
-        font-size: 0.95rem;
-        margin-bottom: 1rem;
+        font-size: 0.9rem;
+        margin-bottom: 0.75rem;
     }
     
-    /* Ajustes en grids */
+    /* Evidencias */
     .cards-grid {
-        gap: 1rem;
-        margin-top: 1rem !important;
+        gap: 0.75rem;
+        margin-top: 0.5rem !important;
     }
     
     .evidence-card {
-        padding: 1.25rem 1rem;
+        padding: 1rem 0.75rem;
+    }
+    
+    .card-icon {
+        font-size: 1.4rem;
+        margin-bottom: 0.5rem;
     }
     
     .card-number {
-        font-size: 1.8rem !important;
+        font-size: 1.6rem !important;
+        margin-bottom: 0.25rem !important;
+    }
+    
+    .card-title {
+        font-size: 0.85rem;
+        margin-bottom: 0.5rem;
     }
     
     .card-body {
-        margin-bottom: 0.75rem;
+        font-size: 0.75rem;
+        margin-bottom: 0.5rem;
     }
     
-    /* Ajustes en timeline */
+    /* Timeline */
     .timeline-item {
-        margin-bottom: 0.75rem;
+        margin-bottom: 0.5rem;
     }
     
     .timeline-content {
-        padding: 0.75rem 1rem;
+        padding: 0.5rem 0.75rem;
     }
     
-    /* Ajustes en flujo */
+    /* Flujo */
     .flow-diagram-container {
-        height: 200px;
-        margin-top: 1.5rem;
+        height: 180px;
+        margin-top: 1rem;
     }
     
     .flow-node {
-        width: 90px;
+        width: 80px;
     }
     
     .node-icon-circle {
-        width: 52px;
-        height: 52px;
-        font-size: 1.2rem;
+        width: 48px;
+        height: 48px;
+        font-size: 1.1rem;
     }
     
-    /* Ajustes en Gantt */
+    /* Gantt */
     .gantt-row {
-        padding: 0.5rem 0;
+        padding: 0.4rem 0;
     }
     
     .gantt-task-name {
         font-size: 0.75rem;
     }
+
+    /* Beneficios */
+    .benefits-grid {
+        gap: 1rem;
+    }
+
+    .benefit-block {
+        padding: 1rem 1.25rem;
+    }
+    
+    /* Conclusiones */
+    .conclusions-list-wrapper {
+        gap: 1rem;
+    }
+
+    .conclusion-item p {
+        font-size: 0.95rem;
+    }
 }
 
-/* Ajustes para Tablets e Interfaces de baja anchura (<= 1024px) */
+/* ==========================================================================
+   2. Tablets e Interfaces de baja anchura (<= 1024px)
+   ========================================================================== */
 @media screen and (max-width: 1024px) {
     .grid-columns-2, .grid-columns-timeline, .grid-columns-budget {
         grid-template-columns: 1fr;
-        gap: 2rem;
+        gap: 1.5rem;
     }
     
     .diagnosis-visual, .budget-chart-container {
@@ -89,12 +123,12 @@
         max-height: 220px;
     }
     
-    /* Reducir tarjetas en evidencias */
+    /* Evidencias */
     .cards-grid {
         grid-template-columns: repeat(2, 1fr);
     }
     
-    /* Ocultar líneas de conexión de beneficiarios en pantallas pequeñas para evitar solapamiento */
+    /* Ocultar elementos decorativos SVG */
     .svg-connections, .svg-flow-lines {
         display: none;
     }
@@ -107,7 +141,7 @@
     }
     
     .node-central {
-        display: none; /* Ocultar nodo central en móviles/tablets */
+        display: none;
     }
     
     .beneficiary-node {
@@ -124,13 +158,14 @@
         text-align: left !important;
     }
     
-    /* Flujo en vertical para tablets */
+    /* Flujo vertical */
     .flow-nodes-wrapper {
         position: relative;
         flex-direction: column;
-        gap: 1.5rem;
+        gap: 1.25rem;
         padding: 0;
         height: auto;
+        align-items: flex-start;
     }
     
     .flow-node {
@@ -139,15 +174,22 @@
         gap: 1.5rem;
         opacity: 0.5;
         text-align: left;
+        align-items: center;
+        transform: scale(0.95);
+    }
+    
+    .flow-node h4 {
+        font-size: 0.95rem;
     }
     
     .flow-node .step-num {
         position: relative;
         top: auto;
         right: auto;
+        margin-left: auto;
     }
     
-    /* Gantt en pantallas pequeñas */
+    /* Gantt */
     .gantt-timeline-headers {
         grid-template-columns: 200px repeat(4, 1fr);
     }
@@ -157,7 +199,366 @@
     }
 }
 
-/* Pantallas Ultra Anchas y 4K (>= 2560px) */
+/* ==========================================================================
+   3. Dispositivos Móviles (<= 767px)
+   ========================================================================== */
+@media screen and (max-width: 767px) {
+    /* Desactivar el escalado rígido de Reveal.js en móvil */
+    .reveal .slides {
+        width: 100% !important;
+        height: 100% !important;
+        transform: none !important;
+        zoom: 1 !important;
+        left: 0 !important;
+        top: 0 !important;
+        margin: 0 !important;
+    }
+    
+    .reveal .slides section {
+        width: 100% !important;
+        height: 100% !important;
+        min-height: 100dvh !important;
+        top: 0 !important;
+        left: 0 !important;
+        display: none !important;
+        flex-direction: column !important;
+        justify-content: flex-start !important;
+        padding: 2.5rem 1.25rem !important;
+        box-sizing: border-box !important;
+        overflow-y: auto !important;
+        transform: none !important;
+    }
+
+    .reveal .slides section.present {
+        display: flex !important;
+    }
+
+    .slide-container {
+        padding: 0 !important;
+        height: auto !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: flex-start !important;
+        gap: 1.5rem;
+    }
+
+    .slide-header {
+        margin-top: 0.5rem;
+        margin-bottom: 1rem;
+        padding-bottom: 0.5rem;
+        flex-shrink: 0;
+    }
+
+    .slide-title {
+        font-size: 1.5rem !important;
+    }
+
+    .section-desc {
+        font-size: 0.85rem;
+        margin-bottom: 1rem;
+    }
+
+    /* 3.1 Portada (Slide 1) */
+    .slide-cover .slide-container {
+        height: 100% !important;
+        justify-content: space-between !important;
+    }
+
+    .main-title {
+        font-size: 2rem !important;
+        line-height: 1.2 !important;
+        margin-bottom: 0.75rem !important;
+    }
+
+    .subtitle {
+        font-size: 0.95rem !important;
+    }
+
+    .cover-footer {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 1.5rem !important;
+        padding-top: 1.5rem !important;
+    }
+
+    .team-list {
+        flex-direction: column !important;
+        gap: 0.5rem !important;
+    }
+
+    .team-member {
+        font-size: 0.85rem;
+    }
+
+    .docent-group {
+        text-align: left !important;
+    }
+
+    .docent-name {
+        font-size: 0.9rem;
+    }
+
+    /* 3.2 Contexto (Slide 2) */
+    .context-body {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem !important;
+    }
+
+    .context-info-box {
+        padding: 1.25rem;
+    }
+
+    .context-info-box h3 {
+        font-size: 1.3rem;
+    }
+
+    .context-info-box p {
+        font-size: 0.85rem;
+    }
+
+    /* Ocultar hotspots en móvil */
+    .hotspots-container {
+        display: none !important;
+    }
+
+    /* 3.3 Diagnóstico (Slide 3) */
+    .mini-stats-grid {
+        grid-template-columns: 1fr !important;
+        gap: 0.75rem;
+    }
+
+    .chart-wrapper {
+        width: 220px !important;
+        height: 220px !important;
+        margin: 1rem auto;
+    }
+
+    .chart-overlay-stat .stat-number {
+        font-size: 1.8rem;
+    }
+
+    .chart-overlay-stat .stat-desc {
+        font-size: 0.65rem;
+    }
+
+    /* 3.4 Evidencias (Slide 4) */
+    .cards-grid {
+        grid-template-columns: 1fr !important;
+        gap: 1rem !important;
+    }
+
+    .evidence-card {
+        padding: 1.25rem !important;
+    }
+
+    /* 3.5 Objetivos (Slide 5) */
+    .objective-general-box {
+        padding: 1.25rem !important;
+        border-radius: 8px !important;
+    }
+
+    .objective-general-box h3 {
+        font-size: 1.3rem;
+    }
+
+    .timeline-container {
+        padding-left: 2rem !important;
+        margin-top: 1rem;
+    }
+
+    .timeline-line {
+        left: 9px !important;
+    }
+
+    .timeline-icon {
+        left: -2rem !important;
+        width: 20px !important;
+        height: 20px !important;
+        font-size: 0.65rem !important;
+    }
+
+    .timeline-content {
+        padding: 0.75rem !important;
+    }
+
+    .timeline-content h4 {
+        font-size: 0.8rem !important;
+    }
+
+    .timeline-content p {
+        font-size: 0.75rem !important;
+    }
+
+    /* 3.6 Alternativas (Slide 7) */
+    .alternative-card {
+        height: auto !important;
+        padding: 1.5rem !important;
+    }
+
+    .alternative-card.selected {
+        transform: none !important;
+    }
+
+    .alt-header h3 {
+        font-size: 1.2rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .alt-list li {
+        font-size: 0.8rem;
+        margin-bottom: 0.5rem;
+    }
+
+    /* 3.7 Flujo (Slide 8) */
+    .flow-diagram-container {
+        margin-top: 0;
+        height: auto !important;
+    }
+
+    .flow-nodes-wrapper {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 1rem !important;
+    }
+
+    .flow-node {
+        width: 100% !important;
+        flex-direction: row !important;
+        gap: 1rem !important;
+        align-items: center !important;
+        text-align: left !important;
+        opacity: 0.8 !important;
+        background: var(--bg-secondary) !important;
+        border: 1px solid var(--border-color) !important;
+        border-radius: 8px !important;
+        padding: 0.5rem 1rem !important;
+        transform: none !important;
+    }
+
+    .node-icon-circle {
+        width: 44px !important;
+        height: 44px !important;
+        font-size: 1.1rem !important;
+        margin-bottom: 0 !important;
+    }
+
+    .success-card {
+        padding: 1.5rem !important;
+        margin: 1rem;
+    }
+
+    .success-card h3 {
+        font-size: 1.2rem;
+    }
+
+    .success-card p {
+        font-size: 0.8rem;
+    }
+
+    /* 3.8 Presupuesto (Slide 9) */
+    .grid-columns-budget {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem !important;
+    }
+
+    .budget-chart-container {
+        height: 200px !important;
+    }
+
+    .total-cost {
+        font-size: 2.2rem !important;
+    }
+
+    .budget-legend {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* 3.9 Cronograma (Slide 10) */
+    .gantt-chart {
+        border: none !important;
+        box-shadow: none !important;
+        background: transparent !important;
+    }
+
+    .gantt-timeline-headers {
+        display: none !important;
+    }
+
+    .gantt-row {
+        grid-template-columns: 1fr !important;
+        gap: 0.5rem !important;
+        padding: 0.75rem !important;
+        border: 1px solid var(--border-color) !important;
+        border-radius: 8px !important;
+        background: #ffffff !important;
+        margin-bottom: 0.5rem !important;
+    }
+
+    .gantt-task-name {
+        font-weight: 600 !important;
+        font-size: 0.85rem !important;
+        padding-right: 0 !important;
+    }
+
+    .gantt-bar-container {
+        height: 24px !important;
+    }
+
+    .gantt-bar {
+        width: 100% !important;
+        margin-left: 0% !important;
+    }
+
+    /* 3.10 Beneficios (Slide 11) */
+    .benefits-grid {
+        grid-template-columns: 1fr !important;
+        gap: 1rem !important;
+    }
+
+    .benefit-block {
+        padding: 1.25rem !important;
+    }
+
+    /* 3.11 Conclusiones (Slide 12) */
+    .conclusion-item {
+        gap: 1rem !important;
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+    }
+
+    .conclusion-number {
+        width: 32px !important;
+        height: 32px !important;
+        font-size: 0.95rem !important;
+    }
+
+    .conclusion-item p {
+        font-size: 0.85rem !important;
+    }
+
+    .thanks-title {
+        font-size: 2.2rem !important;
+        text-align: center;
+    }
+
+    .thanks-subtitle {
+        font-size: 1rem;
+        text-align: center;
+        margin-bottom: 2.5rem;
+    }
+
+    .thanks-footer {
+        flex-direction: column !important;
+        gap: 0.5rem !important;
+        align-items: center !important;
+        font-size: 0.75rem !important;
+    }
+}
+
+/* ==========================================================================
+   4. Pantallas Ultra Anchas y 4K (>= 2000px)
+   ========================================================================== */
 @media screen and (min-width: 2000px) {
     .slide-container {
         max-width: 1800px;
